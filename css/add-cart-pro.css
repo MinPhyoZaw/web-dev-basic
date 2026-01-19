@@ -1,0 +1,16 @@
+#price{
+    font-weight: 200;
+    color: chocolate;
+
+}
+
+.cart-item{
+    background-color: blueviolet;
+    width: 200px;
+    height: auto;
+    padding: 10px;
+}
+
+.cart-name {
+    color: white;
+}

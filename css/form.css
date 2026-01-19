@@ -1,0 +1,16 @@
+#first-heading{
+    color: brown;
+    background-color: aquamarine;
+    font-size: small;
+    
+}
+
+#second-heading{
+    color: white;
+    background-color: black;
+}
+.menu{
+    color: aqua;
+    background-color: brown;
+    text-decoration: none;
+}

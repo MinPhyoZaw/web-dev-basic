@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart Example</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    .product { border: 1px solid #ccc; padding: 10px; margin-bottom: 10px; width: 200px; }
+    button { padding: 5px 10px; cursor: pointer; }
+    #cart-log { white-space: pre-line; margin-top: 10px; }
+  </style>
+</head>
+<body>
+
+  <h1>Shopping Cart</h1>
+  <p>Total Items in Cart: <span id="cart-count">0</span></p>
+  <p id="cart-log"></p>
+
+  <div class="product">
+    <h3 class="name">Coffee</h3>
+    <button class="btn">Add</button>
+  </div>
+
+  <div class="product">
+    <h3 class="name">Tea</h3>
+    <button class="btn">Add</button>
+  </div>
+
+  <div class="product">
+    <h3 class="name">Juice</h3>
+    <button class="btn">Add</button>
+  </div>
+
+  <script src="cart.js"></script>
+</body>
+</html>

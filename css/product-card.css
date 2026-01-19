@@ -1,0 +1,68 @@
+.product-card {
+    width: 250px;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+
+    display: flex;
+    flex-direction: column;
+    
+    gap: 12px;
+
+    font-family: Arial, sans-serif;
+}
+
+/* Product Image */
+.product-img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Title */
+.product-title {
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Price */
+.product-price {
+    font-size: 1.2rem;
+    color: #0a84ff;
+    font-weight: bold;
+}
+
+/* Availability */
+.product-availability {
+    color: #16a34a;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+/* Rating Stars */
+.product-rating i {
+    color: #fbbf24;
+    font-size: 1rem;
+}
+
+/* Button */
+.buy-btn {
+    background-color: #0a84ff;
+    color: #fff;
+    border: none;
+    padding: 10px 16px;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: 0.2s ease;
+}
+
+.buy-btn:hover {
+    background-color: #006edc;
+}

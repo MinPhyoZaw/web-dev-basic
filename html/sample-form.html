@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Registration Form</title>
+</head>
+<body>
+  <h1>User Registration Form</h1>
+  
+  <for method="POST">
+    
+    <!-- Text Input -->
+    <label for="fullname">Full Name:</label>
+    <input type="text" id="fullname" name="fullname" required>
+    <br><br>
+    
+    <!-- Email Input -->
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required>
+    <br><br>
+    
+    <!-- Password Input -->
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" required>
+    <br><br>
+    
+    <!-- Radio Buttons -->
+    <label>Gender:</label>
+    <input type="radio" id="male" name="gender" value="male">
+    <label for="male">Male</label>
+    <input type="radio" id="female" name="gender" value="female">
+    <label for="female">Female</label>
+    <br><br>
+    
+    <!-- Dropdown -->
+    <label for="country">Country:</label>
+    <select id="country" name="country">
+      <option value="usa">USA</option>
+      <option value="uk">UK</option>
+      <option value="myanmar">Myanmar</option>
+    </select>
+    <br><br>
+    
+    <!-- Checkboxes -->
+    <label>Interests:</label>
+    <input type="checkbox" id="sports" name="interests" value="sports">
+    <label for="sports">Sports</label>
+    <input type="checkbox" id="music" name="interests" value="music">
+    <label for="music">Music</label>
+    <input type="checkbox" id="travel" name="interests" value="travel">
+    <label for="travel">Travel</label>
+    <br><br>
+    
+    <!-- Text Area -->
+    <label for="bio">Bio:</label><br>
+    <textarea id="bio" name="bio" rows="4" cols="50"></textarea>
+    <br><br>
+    
+    <!-- Submit Button -->
+    <button type="submit">Register</button>
+    
+  </for>
+</body>
+</html>

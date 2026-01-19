@@ -1,0 +1,90 @@
+
+#sample-box{
+    display: flex;
+    justify-content:center;
+    gap: 10px;
+    flex-wrap: wrap;
+
+}
+img{
+    width: 100%;
+}
+
+.box1 {
+    width: 200px;
+    height: auto;
+    background-color: whitesmoke;
+    border-radius: 5%;
+    flex-shrink: 0;
+    padding:10px
+    
+}
+
+#info{
+    display: flex;
+    gap: 40%;
+}
+
+.price{
+    font-size: small;
+    font-style: italic;
+}
+
+.p-name{
+    font-size: small;
+    color: gray;
+}
+
+.desc{
+    font-size: small;
+    color:grey;
+    font-style: italic;
+}
+
+.instock{
+    font-size: small;
+    color:rgb(7, 248, 7);
+}
+
+
+#action{
+    display: flex;
+    gap:40px
+}
+
+button{
+    width: 100px;
+    height: 40px;
+    background-color: orange;
+    color: white;
+    border:none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+/* .box2 {
+    width: 200px;
+    height: 250px;
+    background-color: indigo;
+    border-radius: 15%;
+}
+.box3 {
+    width: 200px;
+    height: 250px;
+    background-color: crimson;
+    border-radius: 15%;
+} */
+
+/* .child1{
+    width: 50%;
+    height: 80px;
+    background-color: yellow;
+   
+}
+
+.child2{
+    width: 50%;
+    height: 80px;
+    background-color:greenyellow;
+    
+} */
+
