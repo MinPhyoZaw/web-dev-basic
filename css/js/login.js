@@ -1,1 +1,6 @@
-console.log(2 + 9);
+
+function add(a ,b){
+    return a + b ;
+}
+
+add(3,5);
